@@ -1,8 +1,8 @@
 ﻿import { useEffect, useRef, useState } from 'react'
-import first from './cv-1.webp'
-import second from './cv-2.webp'
-import firstText from './cv-1.txt?raw'
-import secondText from './cv-2.txt?raw'
+import first from './assets/cv-1.webp'
+import second from './assets/cv-2.webp'
+import firstText from './assets/cv-1.txt?raw'
+import secondText from './assets/cv-2.txt?raw'
 
 const pages = [first, second]
 

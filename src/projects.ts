@@ -1,4 +1,4 @@
-import marketplace from './marketplace.jpg'
+import marketplace from './assets/marketplace.jpg'
 
 export const skills = [
   ['Frontend', 'JavaScript', 'TypeScript', 'React.js', 'Vite', 'Tailwind CSS'],
